@@ -1,0 +1,11 @@
+# Dependências do ReBeL AI — Tic-Tac-Toe
+# (Python 3.14, Windows 10)
+#
+# cri_lib 0.4.0: clonar e instalar o projeto oficial:
+#   git clone https://github.com/CommonplaceRobotics/CRI-Python-Lib.git
+#   py -m pip install -e CRI-Python-Lib
+#
+# Tkinter faz parte da biblioteca padrão do Python (não precisa de pip).
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0
