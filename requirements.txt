@@ -1,0 +1,18 @@
+# Dependências Python do repositório ReBeL AI — PAP
+#
+# O CRI-Python-Lib é instalado à parte, a partir do projeto oficial:
+#   git clone https://github.com/CommonplaceRobotics/CRI-Python-Lib.git
+#   py -m pip install -e CRI-Python-Lib
+#
+# Tkinter faz parte da biblioteca padrão do Python.
+
+numpy>=1.24
+opencv-python>=4.8
+Pillow>=10.0
+ultralytics>=8.0
+
+# Voz opcional (o assistente também funciona em modo texto).
+SpeechRecognition>=3.10
+
+# O PyAudio é opcional e pode falhar no Python 3.14; vê o README do assistente.
+# pyaudio>=0.2.14

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Configuração local da câmara e execuções
+rebel_tictactoe/data/camera_calibration.json
+vision_out/
+*.log
+logFiles_*.zip
+
+# Pesos e datasets (descarregados à parte)
+*.pt
+*.pth
+*.onnx
+*.engine
+datasets/
+
+# Checkout de terceiros (CRI-Python-Lib é instalado à parte)
+CRI-Python-Lib/
+
+# IDE / sistema
+.vscode/
+.idea/
+desktop.ini
+Thumbs.db
+.DS_Store
